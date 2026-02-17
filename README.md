@@ -2,8 +2,6 @@
 
 **Oneiro** is a mystical, AI-powered dream interpreter that bridges ancient wisdom with modern psychology to decode your subconscious. Supporting over 15 languages, it analyzes dreams through diverse frameworks—such as Freudian, Jungian, and Zhougong—while tailoring insights to your specific religious and cultural background. With a secure personal journal to track your history and a beautifully immersive design, Oneiro guides you on a journey of self-discovery.
 
-![Oneiro App Interface](https://via.placeholder.com/800x450/0f172a/7c3aed?text=Oneiro+Dream+Interpreter)
-
 ## ✨ Key Features
 
 *   **🧠 Multi-Framework Analysis**: Interpret dreams using diverse methodologies:
